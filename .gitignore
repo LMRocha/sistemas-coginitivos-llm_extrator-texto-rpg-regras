@@ -87,10 +87,10 @@ chroma/
 vectorstore/
 
 # PDF Data (original files might be copyrighted)
-data/pdfs/*.pdf
-!data/pdfs/.gitkeep
-data/temp/
-data/cache/
+# data/pdfs/*.pdf
+# !data/pdfs/.gitkeep
+# data/temp/
+# data/cache/
 
 # Logs & Temporary Files
 *.log
